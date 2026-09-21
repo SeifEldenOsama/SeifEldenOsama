@@ -13,7 +13,7 @@
 
 Innovative and results-driven **AI Engineer and AI Automation Engineer (AI Agents )** with comprehensive expertise in **Machine Learning**, **Deep Learning**, and **Computer Vision**. Proven track record of designing and deploying advanced AI-driven solutions, including **Large Language Models (LLMs)**, **Fine-tuning**, and **Retrieval-Augmented Generation (RAG)** architectures.
 
-Experienced in building **AI agents** and intelligent workflow automation pipelines using **LangGraph** and **n8n**, integrating AI models with real-world data sources for end-to-end automation. Proficient in **Python**, **TensorFlow**, **PyTorch**, and modern AI and MLOps tools such as **LangChain**, **LangGraph**, **FastAPI**, **Modal (Serverless)**, and **Streamlit**.
+Experienced in building **AI agents** and intelligent workflow automation pipelines using **LangGraph**, **n8n**, and **Zapier**, integrating AI models with real-world data sources for end-to-end automation. Proficient in **Python**, **TensorFlow**, **PyTorch**, and modern AI and MLOps tools such as **LangChain**, **LangGraph**, **CrewAI**, **DSPy**, **FastAPI**, **Modal (Serverless)**, **AWS**, and **Streamlit**.
 
 ---
 
@@ -64,7 +64,9 @@ Experienced in building **AI agents** and intelligent workflow automation pipeli
 
 - LangChain and LangGraph for LLM applications and AI-agent workflows
 
-- n8n for workflow automation and AI-agent orchestration
+- CrewAI for multi-agent orchestration and DSPy for prompt optimization
+
+- n8n and Zapier for workflow automation and AI-agent orchestration
 
 - FastAPI, Modal (Serverless), ngrok, Streamlit
 
